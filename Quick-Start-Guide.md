@@ -84,4 +84,4 @@ public class BlockRegistry
 ```
 
 #### Blocks with block entities
-You should also take a look at our [Block Entities] wiki page to learn how to create Vanillify-driven blocks with block entities!
+You should also take a look at our [Block Entities](https://github.com/BlazeCodeNet/VanillifyMod/wiki/Block-Entities) wiki page to learn how to create Vanillify-driven blocks with block entities!
