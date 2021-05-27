@@ -1,4 +1,3 @@
-# Quick Start Guide
 ## Creating a item
 To create a item that is compatible with Vanillify, you must create a item that extends the
 class ***ServerItem*** from the Vanillify API. Be sure to check out the [Key Terms](https://github.com/BlazeCodeNet/VanillifyMod/wiki/Key-Terms) page to get a understanding on the constructors arguments.
