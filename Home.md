@@ -15,5 +15,6 @@ dependencies {
 	// Add this to the end
 
 	modImplementation "net.blazecode:VanillifyMod:1.0.1"
+	modImplementation "net.luckperms:api:5.3"
 }
 ```
