@@ -20,6 +20,6 @@ dependencies {
 	// Leave all the stuff thats already in here in your build.gradle alone!
 	// Add this to the end
 
-	modImplementation "net.blazecode:vanillify:1.0.1"
+	modImplementation "net.blazecode:VanillifyMod:1.0.1"
 }
 ```
