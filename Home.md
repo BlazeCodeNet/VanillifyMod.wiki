@@ -6,7 +6,7 @@ our [Quick Start](https://github.com/BlazeCodeNet/VanillifyMod/wiki/Quick-Start-
 Remember to include us in your build.gradle using the following information if necessary:
 
 ### Repository Additon:
-The repository for Vanillify is currently not functional. Please check the releases section for a working .jar!
+```maven { url "https://api.modrinth.com/maven" }```
 
 ### Actual dependency addition:
 ```
