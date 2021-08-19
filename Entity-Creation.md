@@ -1,0 +1,3 @@
+You can create an entity by extending the ServerEntity class. You must override the getRepresentation() method and put a EntityType as the returned value. This EntityType returned will signify what the entity should look for client-side.
+
+For THROWN entities like snowballs, you must extend ServerThrownEntity and your constructor MUST have a LivingEntity(the thrown entity's owner) that gets passed to the super method.
