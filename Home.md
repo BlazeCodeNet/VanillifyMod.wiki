@@ -14,5 +14,5 @@ dependencies {
 	// Leave all the stuff thats already in here in your build.gradle alone!
 	// Add this to the end
 
-        modImplementation "net.blazecode:vanillify:${project.vaillify_version}"
+        modImplementation "net.blazecode:vanillify:${project.vanillify_version}"
 ```
